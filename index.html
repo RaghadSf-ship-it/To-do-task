@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    
+</head>
+<body>
+    <div style="direction: rtl;">
+    <!-- CENTER DIV -->
+        <div class="all">
+            
+            <!-- TASKS TABLE -->
+            <div class="table">
+                <!-- HEADER -->
+                <div class="header">
+                    <h1>مهامي</h1>
+                    <button id="add-btn" class="circular">
+                        <span class="material-symbols-outlined">
+                            add
+                        </span>
+                    </button>
+                </div>
+                <!-- HEADER -->
+
+                 <!-- TASKS-->
+                  <div id="tasks" style=" padding: 20px;">
+                    <!-- TASK -->
+                     <div class="task">
+                        <div style="width:70%;">
+                            <h2>قراءة</h2>
+                        <div>
+                            <span class="material-symbols-outlined">
+                                calendar_month
+                            </span>
+                            <span>
+                                4/12/2026
+                            </span>
+                        </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; width: 20%; ">
+                            <button class="circular" style="background-color:crimson ; color:white">
+                                <span class="material-symbols-outlined">
+                                     delete 
+                                </span>
+                            </button>
+                            <button class="circular" style="background-color:rgb(12, 165, 12) ; color:white">
+                                <span class="material-symbols-outlined">
+                                     check
+                                </span>
+                            </button>
+                            <button class="circular" style="background-color:blue; color:white">
+                                 <span class="material-symbols-outlined">
+                                    edit
+                                </span>
+                            </button>
+                        </div>
+                         <!-- //TASK ACTIONS// -->
+                    </div>
+                    <!-- //TASK// -->
+
+                  </div>
+                  <!-- TASKS-->
+
+            </div>
+            <!-- //TASKS TABLE// -->
+
+        </div>
+    <!-- //CENTER DIV// -->
+    </div>
+   <script src="j.js"></script>
+</body>
+</html>
